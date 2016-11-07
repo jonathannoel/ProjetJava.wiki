@@ -1,4 +1,4 @@
-## Bienvenue sur la page Wiki de (Nom de l'application/jeu).
+## Bienvenue sur la page Wiki du jeu Bataille Navale crée par Jonathan Noël, Armand Tsameza et Pierre Tshiama.
 
 Le jeux/application se base sur le langage de programmation "Java". Ceci est un projet mené dans le cadre des études de 3 étudiants.
 
