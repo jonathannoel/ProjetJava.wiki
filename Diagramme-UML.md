@@ -1,1 +1,1 @@
-![UML](http://img4.hostingpics.net/pics/277980Sanstitre.png)
+L'UML sera bientot publié.
