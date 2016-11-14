@@ -1,1 +1,1 @@
-![UML](http://hpics.li/bf87066)
+![UML](http://img4.hostingpics.net/thumbs/mini_277980Sanstitre.png)
