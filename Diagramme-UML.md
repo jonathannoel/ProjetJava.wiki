@@ -1,1 +1,1 @@
-![UML](http://www.hostingpics.net/viewer.php?id=277980Sanstitre.png)
+![UML](http://img4.hostingpics.net/pics/277980Sanstitre.png)
