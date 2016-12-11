@@ -1,0 +1,1 @@
+A ce stade l'interface console fonctionne bien
