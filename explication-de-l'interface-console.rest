@@ -1,4 +1,7 @@
-                                   la règle de la bataille navale
+                          Interface console du projet Bataille Navale
+A ce stade, BATAILLE NAVALE fonctionne en console; lorsque le jeu est compiler, # vous entrer votre non d'utilisateur (TOTO) par exemple et vous cliquer sur entrer, l'interface console du jeu s'ouvre a vous        
+
+                           la règle de la bataille navale
 Ce jeu de société se joue à deux, l’un contre l’autre sur deux grilles où sont placés 5 navires mis en place par les joueurs. Le but étant de faire couler tous les navires de l’adversaire. C’est à la fois un jeu de réflexion et un jeu de hasard.
 
                     Pour jouer à la bataille navale, il faut par joueur :
